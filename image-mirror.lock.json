@@ -3,57 +3,57 @@
     {
       "source_repository": "registry.community.greenbone.net/community/cert-bund-data",
       "source_channel": "registry.community.greenbone.net/community/cert-bund-data",
-      "source_digest": "registry.community.greenbone.net/community/cert-bund-data@sha256:a20a35e3a2b98d6a73ed742009f658511399f97704b9bb49720160420352c159",
+      "source_digest": "registry.community.greenbone.net/community/cert-bund-data@sha256:39fbfd4f8cae7b6886830737634f83195dade079d4e3be3c3843fdd48ea4d022",
       "destination_repository": "ghcr.io/brennoo/gvm-mirror/cert-bund-data",
-      "destination_digest": "ghcr.io/brennoo/gvm-mirror/cert-bund-data@sha256:a20a35e3a2b98d6a73ed742009f658511399f97704b9bb49720160420352c159",
+      "destination_digest": "ghcr.io/brennoo/gvm-mirror/cert-bund-data@sha256:39fbfd4f8cae7b6886830737634f83195dade079d4e3be3c3843fdd48ea4d022",
       "version": "nightly",
-      "revision": "b7109b8a4200a779688396b8c21828e37b08af5e",
+      "revision": "a8b2848c5d368d267e38d9c521dfe8effcd52e9a",
       "tags": [
-        "sha256-a20a35e3a2b98d6a73ed742009f658511399f97704b9bb49720160420352c159",
+        "sha256-39fbfd4f8cae7b6886830737634f83195dade079d4e3be3c3843fdd48ea4d022",
         "nightly",
-        "b7109b8a4200a779688396b8c21828e37b08af5e"
+        "a8b2848c5d368d267e38d9c521dfe8effcd52e9a"
       ],
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
-      "captured_at": "2026-12-10T23:06:54.809581678Z"
+      "captured_at": "2026-12-11T15:23:14.615931341Z"
     },
     {
       "source_repository": "registry.community.greenbone.net/community/data-objects",
       "source_channel": "registry.community.greenbone.net/community/data-objects",
-      "source_digest": "registry.community.greenbone.net/community/data-objects@sha256:6eb7607f7702219c7c0837ffa3d71d8e572053d5ac7cd1389bf9242865b58300",
+      "source_digest": "registry.community.greenbone.net/community/data-objects@sha256:4b3502ba9ed3d3d14c2254bbc51c3838903735589994e2e75b5ec82a5e6895fb",
       "destination_repository": "ghcr.io/brennoo/gvm-mirror/data-objects",
-      "destination_digest": "ghcr.io/brennoo/gvm-mirror/data-objects@sha256:6eb7607f7702219c7c0837ffa3d71d8e572053d5ac7cd1389bf9242865b58300",
+      "destination_digest": "ghcr.io/brennoo/gvm-mirror/data-objects@sha256:4b3502ba9ed3d3d14c2254bbc51c3838903735589994e2e75b5ec82a5e6895fb",
       "version": "nightly",
       "revision": "877e32b5671db6715ce3bcca0c1094750e7c4d87",
-      "feed_version": "202612100502-enterprise",
+      "feed_version": "202612110502-enterprise",
       "tags": [
-        "sha256-6eb7607f7702219c7c0837ffa3d71d8e572053d5ac7cd1389bf9242865b58300",
+        "sha256-4b3502ba9ed3d3d14c2254bbc51c3838903735589994e2e75b5ec82a5e6895fb",
         "nightly",
         "877e32b5671db6715ce3bcca0c1094750e7c4d87",
-        "202612100502-enterprise"
+        "202612110502-enterprise"
       ],
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
-      "captured_at": "2026-12-10T23:08:15.420525945Z"
+      "captured_at": "2026-12-11T15:24:47.433695914Z"
     },
     {
       "source_repository": "registry.community.greenbone.net/community/dfn-cert-data",
       "source_channel": "registry.community.greenbone.net/community/dfn-cert-data",
-      "source_digest": "registry.community.greenbone.net/community/dfn-cert-data@sha256:027c662f8a003859313433724eaf4834bb98d5c0b49a02d6bb57abca8cb3cebe",
+      "source_digest": "registry.community.greenbone.net/community/dfn-cert-data@sha256:9989cbf96f724a53ab437b6532da5ced333811d95947259bc88fb9e43265b912",
       "destination_repository": "ghcr.io/brennoo/gvm-mirror/dfn-cert-data",
-      "destination_digest": "ghcr.io/brennoo/gvm-mirror/dfn-cert-data@sha256:027c662f8a003859313433724eaf4834bb98d5c0b49a02d6bb57abca8cb3cebe",
+      "destination_digest": "ghcr.io/brennoo/gvm-mirror/dfn-cert-data@sha256:9989cbf96f724a53ab437b6532da5ced333811d95947259bc88fb9e43265b912",
       "tags": [
-        "sha256-027c662f8a003859313433724eaf4834bb98d5c0b49a02d6bb57abca8cb3cebe"
+        "sha256-9989cbf96f724a53ab437b6532da5ced333811d95947259bc88fb9e43265b912"
       ],
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
-      "captured_at": "2026-12-10T23:09:02.643311346Z"
+      "captured_at": "2026-12-11T15:25:43.559010671Z"
     },
     {
       "source_repository": "registry.community.greenbone.net/community/gpg-data",
@@ -134,21 +134,21 @@
     {
       "source_repository": "registry.community.greenbone.net/community/notus-data",
       "source_channel": "registry.community.greenbone.net/community/notus-data",
-      "source_digest": "registry.community.greenbone.net/community/notus-data@sha256:57a5145935e376050b18605cc032b4105799b82dc6776cb0508b8018c0f8d5a7",
+      "source_digest": "registry.community.greenbone.net/community/notus-data@sha256:d9902ffdeff83bf9a32b31ab26e44069b9288e615ea8983417d2b3c1360d67e8",
       "destination_repository": "ghcr.io/brennoo/gvm-mirror/notus-data",
-      "destination_digest": "ghcr.io/brennoo/gvm-mirror/notus-data@sha256:57a5145935e376050b18605cc032b4105799b82dc6776cb0508b8018c0f8d5a7",
+      "destination_digest": "ghcr.io/brennoo/gvm-mirror/notus-data@sha256:d9902ffdeff83bf9a32b31ab26e44069b9288e615ea8983417d2b3c1360d67e8",
       "version": "nightly",
-      "revision": "b4308bbbde6b2a86ddd39c17cf3c8f5317ddf8ee",
+      "revision": "ceb24757d48f5dcb178d799a761627f9f17fa9e4",
       "tags": [
-        "sha256-57a5145935e376050b18605cc032b4105799b82dc6776cb0508b8018c0f8d5a7",
+        "sha256-d9902ffdeff83bf9a32b31ab26e44069b9288e615ea8983417d2b3c1360d67e8",
         "nightly",
-        "b4308bbbde6b2a86ddd39c17cf3c8f5317ddf8ee"
+        "ceb24757d48f5dcb178d799a761627f9f17fa9e4"
       ],
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
-      "captured_at": "2026-12-10T23:10:01.17434844Z"
+      "captured_at": "2026-12-11T15:26:38.052980314Z"
     },
     {
       "source_repository": "registry.community.greenbone.net/community/openvas-scanner",
@@ -225,13 +225,13 @@
     {
       "source_repository": "registry.community.greenbone.net/community/report-formats",
       "source_channel": "registry.community.greenbone.net/community/report-formats",
-      "source_digest": "registry.community.greenbone.net/community/report-formats@sha256:0adc6af838d7fee600e817b385dcdfcb0fe290fbfaa3ae7a8fd711ee43248cf7",
+      "source_digest": "registry.community.greenbone.net/community/report-formats@sha256:d12bcf2f0bf934a9dfa8b204f5bf9816b838226942d451cc14f892108bee0cf9",
       "destination_repository": "ghcr.io/brennoo/gvm-mirror/report-formats",
-      "destination_digest": "ghcr.io/brennoo/gvm-mirror/report-formats@sha256:0adc6af838d7fee600e817b385dcdfcb0fe290fbfaa3ae7a8fd711ee43248cf7",
+      "destination_digest": "ghcr.io/brennoo/gvm-mirror/report-formats@sha256:d12bcf2f0bf934a9dfa8b204f5bf9816b838226942d451cc14f892108bee0cf9",
       "version": "nightly",
       "revision": "32fe37d199ea3e1aea508c56aee98f4dd9fcd8e1",
       "tags": [
-        "sha256-0adc6af838d7fee600e817b385dcdfcb0fe290fbfaa3ae7a8fd711ee43248cf7",
+        "sha256-d12bcf2f0bf934a9dfa8b204f5bf9816b838226942d451cc14f892108bee0cf9",
         "nightly",
         "32fe37d199ea3e1aea508c56aee98f4dd9fcd8e1"
       ],
@@ -239,45 +239,45 @@
         "linux/amd64",
         "linux/arm64"
       ],
-      "captured_at": "2026-12-10T23:11:50.846212411Z"
+      "captured_at": "2026-12-11T15:29:34.980159946Z"
     },
     {
       "source_repository": "registry.community.greenbone.net/community/scap-data",
       "source_channel": "registry.community.greenbone.net/community/scap-data",
-      "source_digest": "registry.community.greenbone.net/community/scap-data@sha256:36f9b5a82d200415442da24de888029a70c6fc520eac42584d49863fe0acfd0f",
+      "source_digest": "registry.community.greenbone.net/community/scap-data@sha256:8f3fec320c15243c9274f4ceb12914b7274bf9dd516d9fcb17ac50c5f48f39ad",
       "destination_repository": "ghcr.io/brennoo/gvm-mirror/scap-data",
-      "destination_digest": "ghcr.io/brennoo/gvm-mirror/scap-data@sha256:36f9b5a82d200415442da24de888029a70c6fc520eac42584d49863fe0acfd0f",
+      "destination_digest": "ghcr.io/brennoo/gvm-mirror/scap-data@sha256:8f3fec320c15243c9274f4ceb12914b7274bf9dd516d9fcb17ac50c5f48f39ad",
       "version": "main",
-      "revision": "a23f51d1bc92ec855731f6c0e7c0cd41e3e22a98",
+      "revision": "a5096c4c28a88fd3032b53d1fac3e8b977e26499",
       "tags": [
-        "sha256-36f9b5a82d200415442da24de888029a70c6fc520eac42584d49863fe0acfd0f",
+        "sha256-8f3fec320c15243c9274f4ceb12914b7274bf9dd516d9fcb17ac50c5f48f39ad",
         "main",
-        "a23f51d1bc92ec855731f6c0e7c0cd41e3e22a98"
+        "a5096c4c28a88fd3032b53d1fac3e8b977e26499"
       ],
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
-      "captured_at": "2026-12-10T23:12:28.777384908Z"
+      "captured_at": "2026-12-11T15:30:11.145343286Z"
     },
     {
       "source_repository": "registry.community.greenbone.net/community/vulnerability-tests",
       "source_channel": "registry.community.greenbone.net/community/vulnerability-tests",
-      "source_digest": "registry.community.greenbone.net/community/vulnerability-tests@sha256:6bd1d0e770f96140d9db60b94e08d2313205cf582717f8ee80a9ba14653d1c50",
+      "source_digest": "registry.community.greenbone.net/community/vulnerability-tests@sha256:118fb47b2f2a96172f92a4ab7e91b45362ca394c6e9f65ff9354eb4a862fd6d3",
       "destination_repository": "ghcr.io/brennoo/gvm-mirror/vulnerability-tests",
-      "destination_digest": "ghcr.io/brennoo/gvm-mirror/vulnerability-tests@sha256:6bd1d0e770f96140d9db60b94e08d2313205cf582717f8ee80a9ba14653d1c50",
+      "destination_digest": "ghcr.io/brennoo/gvm-mirror/vulnerability-tests@sha256:118fb47b2f2a96172f92a4ab7e91b45362ca394c6e9f65ff9354eb4a862fd6d3",
       "version": "nightly",
-      "revision": "313589cd49af5f13d8817911b4ab34318875c456",
+      "revision": "a9d82ce837249b00a3e48a64f4e9b389b77c7b09",
       "tags": [
-        "sha256-6bd1d0e770f96140d9db60b94e08d2313205cf582717f8ee80a9ba14653d1c50",
+        "sha256-118fb47b2f2a96172f92a4ab7e91b45362ca394c6e9f65ff9354eb4a862fd6d3",
         "nightly",
-        "313589cd49af5f13d8817911b4ab34318875c456"
+        "a9d82ce837249b00a3e48a64f4e9b389b77c7b09"
       ],
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
-      "captured_at": "2026-12-10T23:29:02.968432411Z"
+      "captured_at": "2026-12-11T15:41:52.494576592Z"
     }
   ]
 }
