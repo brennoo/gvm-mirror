@@ -263,21 +263,21 @@
     {
       "source_repository": "registry.community.greenbone.net/community/vulnerability-tests",
       "source_channel": "registry.community.greenbone.net/community/vulnerability-tests",
-      "source_digest": "registry.community.greenbone.net/community/vulnerability-tests@sha256:b8430216db778d47ee35c1482d43c92e1d360448fd794122ac189394d2110233",
+      "source_digest": "registry.community.greenbone.net/community/vulnerability-tests@sha256:163b7a84c47b16bf1948e021d0bee6ee255580f2b7b8552e8d98eb2880b89a9f",
       "destination_repository": "ghcr.io/brennoo/gvm-mirror/vulnerability-tests",
-      "destination_digest": "ghcr.io/brennoo/gvm-mirror/vulnerability-tests@sha256:b8430216db778d47ee35c1482d43c92e1d360448fd794122ac189394d2110233",
-      "version": "main",
-      "revision": "c58779146ed3e52b998849debed3227a96140b47",
+      "destination_digest": "ghcr.io/brennoo/gvm-mirror/vulnerability-tests@sha256:163b7a84c47b16bf1948e021d0bee6ee255580f2b7b8552e8d98eb2880b89a9f",
+      "version": "nightly",
+      "revision": "55d215c2ececd35737ad474eb19ac96410cbdc43",
       "tags": [
-        "sha256-b8430216db778d47ee35c1482d43c92e1d360448fd794122ac189394d2110233",
-        "main",
-        "c58779146ed3e52b998849debed3227a96140b47"
+        "sha256-163b7a84c47b16bf1948e021d0bee6ee255580f2b7b8552e8d98eb2880b89a9f",
+        "nightly",
+        "55d215c2ececd35737ad474eb19ac96410cbdc43"
       ],
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
-      "captured_at": "2026-12-18T13:03:27.582835146Z"
+      "captured_at": "2026-12-18T22:12:05.129749254Z"
     }
   ]
 }
