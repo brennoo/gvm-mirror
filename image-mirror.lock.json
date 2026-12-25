@@ -244,21 +244,21 @@
     {
       "source_repository": "registry.community.greenbone.net/community/scap-data",
       "source_channel": "registry.community.greenbone.net/community/scap-data",
-      "source_digest": "registry.community.greenbone.net/community/scap-data@sha256:d63e34ce48d86e00d1330231475c3621136d67b8061c5ec5c58fcbdf1c95fc6a",
+      "source_digest": "registry.community.greenbone.net/community/scap-data@sha256:be29cdbae72e0562764072549f8ffb1bcc59a7a1f874f4808cb298e2cd7fd102",
       "destination_repository": "ghcr.io/brennoo/gvm-mirror/scap-data",
-      "destination_digest": "ghcr.io/brennoo/gvm-mirror/scap-data@sha256:d63e34ce48d86e00d1330231475c3621136d67b8061c5ec5c58fcbdf1c95fc6a",
+      "destination_digest": "ghcr.io/brennoo/gvm-mirror/scap-data@sha256:be29cdbae72e0562764072549f8ffb1bcc59a7a1f874f4808cb298e2cd7fd102",
       "version": "main",
-      "revision": "abe34aa3a9536a8984d40a5da30128e46c7426bf",
+      "revision": "833a36d12831e05f83f3cfda3f36acc2df6f0633",
       "tags": [
-        "sha256-d63e34ce48d86e00d1330231475c3621136d67b8061c5ec5c58fcbdf1c95fc6a",
+        "sha256-be29cdbae72e0562764072549f8ffb1bcc59a7a1f874f4808cb298e2cd7fd102",
         "main",
-        "abe34aa3a9536a8984d40a5da30128e46c7426bf"
+        "833a36d12831e05f83f3cfda3f36acc2df6f0633"
       ],
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
-      "captured_at": "2026-12-24T14:11:08.450800359Z"
+      "captured_at": "2026-12-25T18:50:38.848650026Z"
     },
     {
       "source_repository": "registry.community.greenbone.net/community/vulnerability-tests",
